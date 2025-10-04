@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e431b1a470a2a54c9b5d32a81025f1e, type: 3}
+  m_Name: samurai_indestructible_shrine
+  m_EditorClassIdentifier: 
+  building_Type: 4
+  prefab: {fileID: 6942490089061066261, guid: 73de97e6337034042b68ef48e4c7f399, type: 3}
+  sprite: {fileID: 21300000, guid: 15d21f16e9205c4469ef26b9fd56cf29, type: 3}
+  visual_ghost_prefab: {fileID: 6942490089061066261, guid: 7d8c0c9ed4d0373408a5c2d6e0c43a3e, type: 3}
+  show_in_placement_UI: 1

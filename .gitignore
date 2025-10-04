@@ -1,0 +1,89 @@
+# =============== #
+# Unity / DOTS    #
+# =============== #
+
+# OS-specific junk
+.DS_Store
+Thumbs.db
+
+# User-specific settings
+*.user
+*.userprefs
+*.csproj
+*.pidb
+*.suo
+*.sln
+*.tmp
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Unity generated folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+UserSettings/
+
+# Unity cache
+/[Aa]ssets/AssetStoreTools*
+
+# Crash reports
+sysinfo.txt
+
+# Build artifacts
+*.apk
+*.aab
+*.unitypackage
+*.exe
+*.app
+*.xcodeproj
+*.xcworkspace
+*.ipa
+
+# DOTS / Burst / ECS
+[Bb]urstCache/
+[Bb]urstDebugInformation/
+[Bb]urstOutput/
+
+# Rider / VSCode / JetBrains
+.idea/
+.vscode/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+
+# Logs
+*.log
+
+# Ignore local test results
+[Tt]estResults/
+
+# =============== #
+# Custom ignores  #
+# =============== #
+
+# Ignore large binaries (executables, audio, etc.)
+*.wav
+*.mp3
+*.ogg
+*.mp4
+*.avi
+*.zip
+*.rar
+*.7z
+*.tar.gz
+*.dll
+
+# Ignore OneDrive/Cloud sync metadata
+*.lnk
+desktop.ini

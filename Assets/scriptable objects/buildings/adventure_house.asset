@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e431b1a470a2a54c9b5d32a81025f1e, type: 3}
+  m_Name: adventure_house
+  m_EditorClassIdentifier: 
+  building_Type: 2
+  prefab: {fileID: 1895519670347185507, guid: 48403d5ada186144d82e436d06f44b88, type: 3}
+  sprite: {fileID: 21300000, guid: 479ae52d8605b304f8a52c98174e4646, type: 3}
+  visual_ghost_prefab: {fileID: 1895519670347185507, guid: 883bfd058b713274e9356f9e51a4af7c, type: 3}
+  show_in_placement_UI: 1

@@ -1,0 +1,3 @@
+repository "DOTS_RTS@WazardProject@cloud"
+  path "/"
+    smartbranch "/main/animations_test"
